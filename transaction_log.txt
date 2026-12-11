@@ -1,0 +1,5 @@
+Wed Dec 09 16:57:06 2026 | NEW CANDIDATE: pop (id 1)
+Wed Dec 09 16:57:20 2026 | jo voted for Candidate #1 (pop)
+Wed Dec 09 16:57:32 2026 | NEW CANDIDATE: hill (id 2)
+Wed Dec 09 16:57:54 2026 | go voted for Candidate #2 (hill)
+Wed Dec 09 16:58:27 2026 | dog voted for Candidate #1 (pop)
